@@ -1,0 +1,133 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "JavaScript Basics",
+      "description": "Learn the fundamentals of JavaScript including variables, functions, loops, and DOM manipulation.",
+      "content": "JavaScript is one of the most popular programming languages used for web development. It allows developers to create interactive and dynamic websites. Core concepts include variables, data types, functions, arrays, objects, loops, and events.",
+      "category": "JavaScript",
+      "level": "Beginner",
+      "author": "John Doe",
+      "duration": "6 Weeks",
+      "imageUrl": "https://picsum.photos/seed/javascript/800/400",
+      "date": "2026-05-01"
+    },
+    {
+      "id": "2",
+      "title": "Advanced React Development",
+      "description": "Master React Hooks, Context API, Redux, and performance optimization.",
+      "content": "React is a powerful JavaScript library for building modern user interfaces. Learn component-based architecture, hooks like useState and useEffect, routing, API integration, Redux Toolkit, and advanced optimization techniques.",
+      "category": "React",
+      "level": "Intermediate",
+      "author": "Jane Smith",
+      "duration": "8 Weeks",
+      "imageUrl": "https://picsum.photos/seed/react/800/400",
+      "date": "2026-05-03"
+    },
+    {
+      "id": "3",
+      "title": "Python for Beginners",
+      "description": "Start your Python programming journey with simple and practical examples.",
+      "content": "Python is known for its clean syntax and readability. Learn variables, loops, functions, file handling, object-oriented programming, and popular libraries used in automation, AI, and web development.",
+      "category": "Python",
+      "level": "Beginner",
+      "author": "Mike Johnson",
+      "duration": "5 Weeks",
+      "imageUrl": "https://picsum.photos/seed/python/800/400",
+      "date": "2026-05-05"
+    },
+    {
+      "id": "4",
+      "title": "Java Programming Masterclass",
+      "description": "Comprehensive guide to Java programming and object-oriented concepts.",
+      "content": "Java is a versatile programming language used for enterprise applications, Android development, and backend systems. Topics include classes, objects, inheritance, polymorphism, collections, exception handling, and JDBC.",
+      "category": "Java",
+      "level": "Intermediate",
+      "author": "Sarah Wilson",
+      "duration": "10 Weeks",
+      "imageUrl": "https://picsum.photos/seed/java/800/400",
+      "date": "2026-05-07"
+    },
+    {
+      "id": "5",
+      "title": "Node.js and Express API Development",
+      "description": "Build scalable backend applications using Node.js and Express.",
+      "content": "Learn server-side JavaScript with Node.js. Create REST APIs, handle routing, authentication, middleware, database integration, and deployment using Express framework.",
+      "category": "Node.js",
+      "level": "Advanced",
+      "author": "David Miller",
+      "duration": "7 Weeks",
+      "imageUrl": "https://picsum.photos/seed/nodejs/800/400",
+      "date": "2026-05-09"
+    },
+    {
+      "id": "6",
+      "title": "C Programming Fundamentals",
+      "description": "Understand the basics of C programming language and memory management.",
+      "content": "C is a foundational programming language used in system programming and embedded systems. Learn syntax, loops, arrays, pointers, functions, structures, and dynamic memory allocation.",
+      "category": "C",
+      "level": "Beginner",
+      "author": "Robert Brown",
+      "duration": "6 Weeks",
+      "imageUrl": "https://picsum.photos/seed/c/800/400",
+      "date": "2026-05-11"
+    },
+    {
+      "id": "7",
+      "title": "C++ Object-Oriented Programming",
+      "description": "Learn advanced OOP concepts and STL in C++.",
+      "content": "C++ extends C with object-oriented programming features. Topics include classes, inheritance, polymorphism, templates, STL containers, algorithms, and competitive programming basics.",
+      "category": "C++",
+      "level": "Intermediate",
+      "author": "Emily Davis",
+      "duration": "8 Weeks",
+      "imageUrl": "https://picsum.photos/seed/cplusplus/800/400",
+      "date": "2026-05-13"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@codehub.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Rahul Patel",
+      "email": "rahul@gmail.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "id": "3",
+      "name": "Sneha Shah",
+      "email": "sneha@gmail.com",
+      "password": "123456",
+      "role": "student"
+    },
+    {
+      "name": "Maitri",
+      "email": "maitri@gamil.com",
+      "password": "1236",
+      "role": "user",
+      "id": "axHCIa6dJ9M"
+    },
+    {
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "1236",
+      "role": "user",
+      "id": "3MhcKJwEC1A"
+    },
+    {
+      "name": "Maitri",
+      "email": "maitri@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "id": "OyY7DpkrI_E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
